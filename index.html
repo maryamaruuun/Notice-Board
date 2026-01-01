@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Notice Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Notice Board</h1>
+  <p class="sub">University Department Announcements</p>
+
+  <button id="openModal" class="btn primary">+ Add New Notice</button>
+
+  <h3>Filter by Department</h3>
+  <div class="filters">
+    <button class="active" onclick="filterNotices('All', event)">All</button>
+    <button onclick="filterNotices('Computer Science', event)">Computer Science</button>
+    <button onclick="filterNotices('Business', event)">Business</button>
+    <button onclick="filterNotices('Medicine', event)">Medicine</button>
+    <button onclick="filterNotices('Engineering', event)">Engineering</button>
+    <button onclick="filterNotices('Administration', event)">Administration</button>
+  </div>
+
+  <div id="noticeList"></div>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="noticeModal">
+  <div class="modal-content modern">
+    <div class="modal-header">
+      <h2>Add New Notice</h2>
+      <span class="close">&times;</span>
+    </div>
+
+    <div class="form-group">
+      <label>Notice Title</label>
+      <input id="title" type="text" placeholder="e.g., Spring Semester Exam Schedule">
+    </div>
+
+    <div class="form-group">
+      <label>Description</label>
+      <textarea id="description" placeholder="Enter the full notice details..."></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Notice Type</label>
+      <select id="type">
+        <option value="">Select notice type</option>
+        <option>Exam</option>
+        <option>Holiday</option>
+        <option>General</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Department</label>
+      <select id="department">
+        <option value="">Select a department</option>
+        <option>Computer Science</option>
+        <option>Business</option>
+        <option>Medicine</option>
+        <option>Engineering</option>
+        <option>Administration</option>
+      </select>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn primary" onclick="addNotice()">Add Notice</button>
+      <button class="btn cancel" onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

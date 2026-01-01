@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+.sub {
+  color: gray;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #2563eb;
+  color: white;
+}
+
+.btn.cancel {
+  background: #f3f4f6;
+}
+
+/* Filters */
+.filters button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.filters .active {
+  background: #2563eb;
+  color: white;
+}
+
+/* Notice Card */
+.notice {
+  background: #ffffff;
+  padding: 24px;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb; /* border guud */
+}
+
+/* Header: title left, tags right */
+.notice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.notice-title {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* Description */
+.notice-desc {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+/* Tags (geeska midig) */
+.notice-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.exam { background: #fde68a; }
+.holiday { background: #86efac; }
+.general { background: #bfdbfe; }
+.department { background: #e5e7eb; }
+
+/* Divider + date */
+.notice-footer {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb; /* border dhexe */
+  color: #6b7280;
+  font-size: 13px;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content.modern {
+  background: white;
+  width: 500px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.15);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.form-group {
+  margin-top: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.form-group textarea {
+  min-height: 90px;
+}
+
+
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10em;
+  margin-top: 20px;
+}
+
+
