@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Notice Board</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -36,18 +37,18 @@
 
     <div class="form-group">
       <label>Notice Title</label>
-      <input id="title" type="text" placeholder="e.g., Spring Semester Exam Schedule">
+      <input id="title" type="text" placeholder="Notice title">
     </div>
 
     <div class="form-group">
       <label>Description</label>
-      <textarea id="description" placeholder="Enter the full notice details..."></textarea>
+      <textarea id="description" placeholder="Notice description"></textarea>
     </div>
 
     <div class="form-group">
       <label>Notice Type</label>
       <select id="type">
-        <option value="">Select notice type</option>
+        <option value="">Select type</option>
         <option>Exam</option>
         <option>Holiday</option>
         <option>General</option>
@@ -57,7 +58,7 @@
     <div class="form-group">
       <label>Department</label>
       <select id="department">
-        <option value="">Select a department</option>
+        <option value="">Select department</option>
         <option>Computer Science</option>
         <option>Business</option>
         <option>Medicine</option>
@@ -67,7 +68,7 @@
     </div>
 
     <div class="modal-actions">
-      <button class="btn primary" onclick="addNotice()">Add Notice</button>
+      <button class="btn primary" onclick="addNotice()">Add</button>
       <button class="btn cancel" onclick="closeModal()">Cancel</button>
     </div>
   </div>

@@ -13,13 +13,13 @@ function closeModal() {
 }
 
 function addNotice() {
-  const title = document.getElementById("title").value;
-  const desc = document.getElementById("description").value;
+  const title = titleInput.value;
+  const desc = description.value;
   const type = document.getElementById("type").value;
   const dept = document.getElementById("department").value;
 
   if (!title || !desc || !type || !dept) {
-    alert("Please fill all fields");
+    alert("Fill all fields");
     return;
   }
 
@@ -31,8 +31,8 @@ function addNotice() {
     date: new Date().toDateString()
   });
 
-  document.getElementById("title").value = "";
-  document.getElementById("description").value = "";
+  titleInput.value = "";
+  description.value = "";
 
   closeModal();
   displayNotices(notices);
@@ -42,24 +42,17 @@ function displayNotices(list) {
   noticeList.innerHTML = "";
 
   list.forEach(n => {
-    const typeClass = n.type.toLowerCase();
-
     noticeList.innerHTML += `
       <div class="notice">
         <div class="notice-header">
           <h3 class="notice-title">${n.title}</h3>
-
           <div class="notice-tags">
-            <span class="tag ${typeClass}">${n.type}</span>
+            <span class="tag ${n.type.toLowerCase()}">${n.type}</span>
             <span class="tag department">${n.dept}</span>
           </div>
         </div>
-
         <p class="notice-desc">${n.desc}</p>
-
-        <div class="notice-footer">
-          <small>${n.date}</small>
-        </div>
+        <div class="notice-footer">${n.date}</div>
       </div>
     `;
   });

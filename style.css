@@ -14,7 +14,12 @@ body {
   padding: 20px;
 }
 
+h1 {
+  text-align: center;
+}
+
 .sub {
+  text-align: center;
   color: gray;
 }
 
@@ -26,23 +31,26 @@ body {
   cursor: pointer;
 }
 
-.btn.primary {
+.primary {
   background: #2563eb;
   color: white;
 }
 
-.btn.cancel {
-  background: #f3f4f6;
+.cancel {
+  background: #e5e7eb;
 }
 
 /* Filters */
+.filters {
+  margin-bottom: 20px;
+}
+
 .filters button {
   margin: 5px;
   padding: 8px 12px;
-  border: 1px solid #e5e7eb;
-  border-radius: 6px;
+  border: 1px solid #ddd;
   background: white;
-  cursor: pointer;
+  border-radius: 6px;
 }
 
 .filters .active {
@@ -50,36 +58,30 @@ body {
   color: white;
 }
 
-/* Notice Card */
+/* Notice */
 .notice {
-  background: #ffffff;
-  padding: 24px;
-  margin-top: 20px;
+  background: white;
+  padding: 20px;
   border-radius: 10px;
-  border: 1px solid #e5e7eb; /* border guud */
+  border: 1px solid #e5e7eb;
+  margin-top: 20px;
 }
 
-/* Header: title left, tags right */
 .notice-header {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
   gap: 10px;
 }
 
 .notice-title {
-  font-size: 20px;
   margin: 0;
 }
 
-/* Description */
 .notice-desc {
-  color: #4b5563;
-  line-height: 1.6;
   margin-top: 10px;
+  color: #4b5563;
 }
 
-/* Tags (geeska midig) */
 .notice-tags {
   display: flex;
   gap: 6px;
@@ -87,9 +89,9 @@ body {
 }
 
 .tag {
+  font-size: 12px;
   padding: 4px 10px;
   border-radius: 20px;
-  font-size: 12px;
 }
 
 .exam { background: #fde68a; }
@@ -97,13 +99,12 @@ body {
 .general { background: #bfdbfe; }
 .department { background: #e5e7eb; }
 
-/* Divider + date */
 .notice-footer {
-  margin-top: 16px;
-  padding-top: 12px;
-  border-top: 1px solid #e5e7eb; /* border dhexe */
-  color: #6b7280;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
   font-size: 13px;
+  color: #6b7280;
 }
 
 /* Modal */
@@ -111,39 +112,30 @@ body {
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(0,0,0,.55);
-  display: flex;
-  align-items: center;
+  background: rgba(0,0,0,.5);
   justify-content: center;
+  align-items: center;
 }
 
-.modal-content.modern {
+.modal-content {
   background: white;
   width: 500px;
-  padding: 24px;
+  padding: 20px;
   border-radius: 12px;
-  box-shadow: 0 20px 40px rgba(0,0,0,.15);
 }
 
 .modal-header {
   display: flex;
   justify-content: space-between;
-  align-items: center;
 }
 
 .close {
-  font-size: 22px;
   cursor: pointer;
+  font-size: 22px;
 }
 
 .form-group {
   margin-top: 15px;
-}
-
-.form-group label {
-  display: block;
-  font-weight: 600;
-  margin-bottom: 6px;
 }
 
 .form-group input,
@@ -151,21 +143,36 @@ body {
 .form-group select {
   width: 100%;
   padding: 10px;
-  border: 1px solid #ddd;
   border-radius: 6px;
+  border: 1px solid #ddd;
 }
-
-.form-group textarea {
-  min-height: 90px;
-}
-
 
 .modal-actions {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10em;
   margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
 }
 
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
 
+  .notice-header {
+    flex-direction: column;
+  }
+
+  .modal-content {
+    width: 95%;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .modal-actions button {
+    width: 100%;
+  }
+}
